@@ -1,0 +1,55 @@
+Project Goal: Generate a modern, static, front-end-only e-commerce website for an adult novelty store, optimized for deployment on Netlify. The website should feature a curated selection of sex toys and premium men’s underwear, with a sophisticated and discreet aesthetic.
+
+Website Type: Static, single-page application (SPA) or multi-page static site. No backend required for product management or order processing; all product data will be hardcoded into the front-end.
+
+Design Aesthetic & User Experience:
+
+ • Overall Theme: Minimalist, elegant, and high-end, evoking a
+luxury boutique experience. Prioritize a clean, uncluttered layout with a dark-themed UI (e.g., charcoal or deep navy background) and accent colors in gold, deep purple, or muted jewel tones.
+ • Typography: Use a sophisticated, readable sans-serif font for body text (e.g., Inter, Lato) and a more stylized, elegant font for headings (e.g., Playfair Display, Cormorant Garamond).
+ • Navigation: A persistent header with links for “Home,” “Toys,” “Wears,” “About Us,” and a shopping cart icon. The cart should be non-functional but visually present.
+ • Product Display: Products should be displayed in a responsive grid. On hover, each product card should subtly zoom in and display the price and an “Add to Cart” button. Clicking a product should open a modal (or navigate to a static page) with a larger image, product description, and price.
+
+Technical Specifications:
+
+ • Framework: React with Vite.
+ • Styling: Tailwind CSS for a utility-first workflow.
+ • Deployment: The project should be structured for easy, one-click deployment to Netlify.
+
+Content and Product Information:
+
+1. Product Catalog:
+
+ • Toys Category:
+ ◦ High-Tech Butt Plugs: $80
+ ◦ Rechargeable Prostate Massagers: $86
+ ◦ Vibration Strokers: $75
+ ◦ Multi-Speed Vibrating Rings: $66
+ ◦ Smart Toy/Remote-Control Vibrators: $235
+ ◦ Silicone Dildos: $45
+ • Wears Category:
+ ◦ Designer Briefs: $30
+ ◦ Jockstraps: $35
+ ◦ Premium Fabric Trunks: $25
+ ◦ Premium Fabric Boxer: $25
+ ◦ Thong: $30
+ ◦ Harness: $45
+
+2. Image Resources:
+
+Please use the following high-quality, royalty-free images for the products. Ensure they are integrated cleanly into the product grid and detail views.
+
+ • General Toys Image: https://plus.unsplash.com/premium_photo-1700028099087-2330d98e860a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2V4JTIwdG95fGVufDB8fDB8fHww
+ • Men’s Underwear (Briefs/Boxers): https://images.pexels.com/photos/8874879/pexels-photo-8874879.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1
+ • Men’s Thong/Jockstrap: https://images.pexels.com/photos/11531187/pexels-photo-11531187.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500
+
+3. Website Copy:
+
+ • Homepage Headline: “Pleasure, Redefined.”
+ • Homepage Sub-headline: “Explore our curated collection of luxury toys and designer wear, designed for the modern connoisseur.”
+ • About Us Section: A brief, elegant paragraph about the brand’s commitment to quality, discretion, and sexual wellness.
+ • Footer: Include placeholder social media icons (Instagram, Twitter) and a prominent badge or text that says “Discreet Shipping Guaranteed.”
+
+Final Output:
+
+The final output should be a complete, runnable React project that can be installed with npm install and started with npm run dev. The code should be well-structured, with components for the navigation, product grid, product cards, and footer. All product data and images should be hardcoded within the application.
